@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中2の冬からはじめる 地域みらい留学ガイド</title>
+<meta name="claude:search" content="中学2年生とその保護者向けに、1月から3月に月ごとにやることと、中3の4月から高校入学までの大まかな流れをまとめた1ページのガイドです. スマホで縦に読む作りで、困ったときのQ&Aもあります. 進路ガイド、受験スケジュールの案内ページに近いものです.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{--nv:#1941A0;--dn:#15295A;--sk:#EBF8FF;--ye:#FFEF35;--am:#F6A811;--amt:#B5790A;--mb:#3D85C6;--ink:#333;--sub:#666;--line:#D6E0F3;--bg:#fff;--card:#fff;--onnv:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--nv:#7FA4F0;--dn:#0d1830;--sk:#14223f;--ink:#e6eaf2;--sub:#a9b3c6;--line:#2b3b5e;--bg:#0f1621;--card:#141d2c;--onnv:#0f1621;--amt:#F6A811}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;font-weight:500;color:var(--ink);background:var(--bg);line-height:1.75;font-size:15px;-webkit-text-size-adjust:100%;padding-bottom:84px}
+a{color:var(--nv)}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;letter-spacing:.1em;color:var(--nv)}
+b,strong{font-weight:700}
+em{font-style:normal}
+
+/* 確認用の帯（公開時に外す） */
+.mock{background:var(--dn);color:#fff;font-size:12px;padding:8px 0}
+.mock .wrap{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.mock b{background:var(--ye);color:var(--dn);border-radius:999px;padding:1px 10px;letter-spacing:.1em}
+.mock select{font:inherit;border-radius:999px;border:0;padding:3px 10px;background:#fff;color:var(--dn)}
+
+/* ファーストビュー */
+.fv{background:#1941A0;color:#fff;border-radius:0 0 32px 32px;padding:28px 0 26px}
+.eyebrow{display:inline-block;background:var(--ye);color:#15295A;font-weight:700;font-size:12px;border-radius:999px;padding:2px 12px;letter-spacing:.1em}
+.fv h1{color:#fff;font-size:26px;line-height:1.45;margin:10px 0 6px}
+.fv .lede{font-size:14px;opacity:.95}
+.three{margin-top:18px;background:#fff;color:#333;border-radius:10px;padding:16px}
+.three .lb{font-size:12px;color:#1941A0;font-weight:700;letter-spacing:.1em}
+.three h2{font-size:20px;margin:2px 0 8px;letter-spacing:.06em}
+.three ol{list-style:none;counter-reset:n}
+.three li{counter-increment:n;position:relative;padding:10px 0 10px 36px;border-top:1px solid #e3eaf6}
+.three li::before{content:"";position:absolute;left:2px;top:12px;width:20px;height:20px;border:2px solid #1941A0;border-radius:4px;background:#fff}
+.three li b{display:block;font-size:15.5px;color:#15295A}
+.three li span{display:block;font-size:13px;color:#555;line-height:1.6}
+.three li span.soon{display:inline-block;color:#1941A0;font-size:12px;margin-top:4px}
+.three li a{font-size:13px;font-weight:700}
+
+/* 月のタブ */
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px}
+.months a{display:block;text-align:center;text-decoration:none;color:#fff;background:#3054AA;border:1.5px solid rgba(255,255,255,.45);border-radius:10px;padding:8px 2px;position:relative}
+.months a .m{font-family:"Zen Maru Gothic";font-size:18px;line-height:1.2}
+.months a .t{font-size:11px;opacity:.9}
+.months a.cur{background:#FFEF35;border-color:#FFEF35;color:#15295A}
+.koma{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:#F6A811;color:#fff;font-size:10px;font-weight:700;border-radius:999px;padding:0 6px;white-space:nowrap}
+
+/* セクション */
+section.sec{padding:36px 0 8px}
+.sec>h2{font-size:21px;margin-bottom:4px}
+.logo{background:#fff;text-align:center;padding:16px 16px 12px}
+.logo img{width:min(280px,72%);height:auto;display:inline-block}
+.sec>h2.sign{background:#1941A0;color:#fff;border-radius:4px;padding:14px 16px;margin-bottom:12px;font-size:19px;letter-spacing:.06em;font-weight:700;text-align:left}
+
+.sec>.lead{font-size:14px;color:var(--sub);margin-bottom:16px}
+.src{font-size:12px;color:var(--sub);background:var(--sk);border-radius:10px;padding:8px 12px;margin-bottom:16px}
+
+/* 月のカード */
+.mon{border:1.5px solid var(--nv);border-radius:10px;background:var(--card);margin-bottom:14px;padding:14px 16px;scroll-margin-top:12px}
+.mon.cur{background:var(--sk)}
+.mon .hd{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.mon .hd .m{font-family:"Zen Maru Gothic";font-size:26px;color:var(--nv);line-height:1}
+.mon .hd .nm{font-family:"Zen Maru Gothic";font-size:17px;color:var(--nv);letter-spacing:.08em}
+.mon .hd .badge{background:var(--am);color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:0 8px;letter-spacing:.05em}
+.mon ul{list-style:none}
+.mon li{padding:7px 0;border-top:1px solid var(--line);font-size:14.5px}
+.mon li small{display:block;color:var(--sub);font-size:12.5px;line-height:1.6}
+.who{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.who.p{background:#EBF8FF;color:#1941A0;border:1px solid #c9dcf3}
+.who.k{background:#FFEF35;color:#15295A}
+.ev{margin-top:10px;background:#FFFBD6;color:#333;border-radius:10px;padding:8px 12px;font-size:13.5px}
+.ev b{color:#8a6d00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ev{background:#2e2a12;color:var(--ink)}:root:not([data-theme="light"]) .ev b{color:var(--ye)}}
+.lab{display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:999px;padding:0 8px;margin-right:6px;vertical-align:1px}
+.lab.plan{background:var(--nv);color:var(--onnv)}
+.lab.fix{background:var(--mb)}
+.why{margin-top:18px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.45);border-radius:10px;padding:14px 16px}
+.why h2{color:#fff;font-size:18px;margin-bottom:6px;letter-spacing:.06em}
+.why p{font-size:14px;line-height:1.7}
+.why b{background:linear-gradient(transparent 60%,rgba(255,239,53,.55) 60%)}
+.vd{display:block;margin-top:18px;color:#fff}
+.vd .im{display:block;position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1.5px solid rgba(255,255,255,.45);background:#000}
+.vd iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vd .im>a{display:block;position:absolute;inset:0}
+.vd .im img{display:block;width:100%;height:100%;object-fit:cover}
+.vd .pl{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(25,65,160,.88);border:2px solid #fff}
+.vd .pl::after{content:"";position:absolute;left:25px;top:19px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #fff}
+.vd a.cap{color:#fff}
+.vd .cap{display:block;margin-top:8px;font-size:12.5px;line-height:1.6;opacity:.9}
+.fes{border:1.5px dashed var(--nv);border-radius:10px;background:var(--card);padding:10px 12px;margin:8px 0 6px}
+.fes h3{font-size:14px;margin-bottom:4px;color:var(--nv)}
+.fes p{font-size:13.5px}
+.fes ul{list-style:none;margin-top:6px}
+.fes li{font-size:13.5px;padding:4px 0;border-top:1px solid var(--line)}
+.fes li b{display:inline-block;min-width:6.5em;color:var(--nv)}
+.ev a{font-weight:700}
+.mon li a.go{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;background:#FFEF35;color:#15295A;border:2px solid #1941A0;border-radius:999px;padding:10px 18px;font-size:14.5px;font-weight:700;letter-spacing:.06em;text-decoration:none}
+.mon li a.go::after{content:"→";font-size:16px}
+.mon li a.go:hover{background:#fff6a0}
+.bn{display:block;margin:8px 0 6px}
+.bn img{display:block;width:100%;height:auto;border-radius:10px}
+.pr{margin-top:10px;border:1.5px solid var(--nv);border-radius:10px;padding:10px 12px;background:var(--sk);font-size:13.5px}
+.pr b{color:var(--nv);font-family:'Zen Maru Gothic',sans-serif}
+.pr ul{margin:6px 0 0;padding:0;list-style:none}
+.pr li{position:relative;padding:3px 0 3px 22px;border:0}
+.pr li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:6px;border-left:2.5px solid #F6A811;border-bottom:2.5px solid #F6A811;transform:rotate(-45deg)}
+.qa .a .links{margin-top:8px}
+.lab.ref{background:var(--amt)}
+
+/* 4月からの流れ */
+.flow{list-style:none;border-left:3px solid var(--nv);margin-left:8px}
+.flow li{position:relative;padding:0 0 16px 18px}
+.flow li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--card);border:3px solid var(--nv)}
+.flow .w{font-size:12px;color:var(--sub);font-weight:700}
+.flow .nm{font-family:"Zen Maru Gothic";font-size:17px;color:var(--nv);letter-spacing:.08em}
+.flow p{font-size:14px}
+.flow .pt{font-size:13px;color:var(--amt);font-weight:700}
+.flow .fes li{padding:4px 0;border-top:1px solid var(--line)}
+.flow .fes li::before{content:none}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.soon{display:inline-block;background:var(--sk);color:var(--nv);border:1.5px dashed var(--nv);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;letter-spacing:.05em}
+.pill{display:inline-block;border:1.5px solid var(--nv);color:var(--nv);border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none;letter-spacing:.05em;background:var(--card)}
+
+/* 困ったときは */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:none}
+.tabs button{flex:none;font:inherit;font-size:13.5px;border:1.5px solid var(--nv);color:var(--nv);background:var(--card);border-radius:999px;padding:6px 14px;cursor:pointer;letter-spacing:.05em}
+.tabs button[aria-selected="true"]{background:var(--nv);color:var(--onnv)}
+.qa{border:1.5px solid var(--nv);border-radius:10px;background:var(--card);margin-bottom:8px}
+.qa summary{cursor:pointer;list-style:none;padding:11px 14px 11px 40px;position:relative;font-weight:700;font-size:14.5px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{content:"Q";position:absolute;left:14px;top:10px;color:var(--amt);font-family:"Zen Maru Gothic";font-size:17px}
+.qa .a{padding:0 14px 12px 40px;font-size:14px;position:relative}
+.qa .a::before{content:"A";position:absolute;left:14px;top:-2px;color:var(--nv);font-family:"Zen Maru Gothic";font-size:17px}
+.qa .a small{display:block;color:var(--sub);font-size:12px;margin-top:4px}
+
+/* LINE */
+.ask{background:var(--sk);border-radius:10px;padding:18px 16px;text-align:center;margin-top:12px}
+.ask p{font-size:14px;margin-bottom:10px}
+.btn{display:inline-block;background:var(--nv);color:var(--onnv);border-radius:999px;padding:11px 26px;font-weight:700;text-decoration:none;letter-spacing:.1em;font-size:15px}
+.dock{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 35%);text-align:center;z-index:5;pointer-events:none}
+.dock .btn{pointer-events:auto;border:2px solid var(--bg)}
+.dock{transition:opacity .2s}
+.dock.off{opacity:0;visibility:hidden}
+
+footer{margin-top:36px;padding:20px 0;border-top:1px solid var(--line);font-size:12px;color:var(--sub)}
+footer a{margin-right:12px}
+@media (min-width:640px){.fv h1{font-size:32px}}
+</style>
+</head>
+<body>
+
+
+<div class="logo"><img src="img/logo.png" alt="越えて、行こう。地域みらい留学" width="600" height="187"></div>
+<header class="fv"><div class="wrap">
+ <h1>中2の冬から はじめる<br>地域みらい留学ガイド</h1>
+ <p class="lede">中学2年生の1月から3月にやることを、月ごとにまとめました<br>中学3年生になる4月から入学までの流れも、このページの後半でご紹介しています</p>
+
+ <div class="vd">
+  <span class="im" data-yt="Uy8Q1D6YkuQ" data-t="【1分で知る！】卒業生が語る地域みらい留学を通して得た成長"><a href="https://youtu.be/Uy8Q1D6YkuQ" target="_blank" rel="noopener"><img src="img/movie.jpg" alt="【1分で知る！】卒業生が語る地域みらい留学を通して得た成長" width="960" height="540"><span class="pl" aria-hidden="true"></span></a></span>
+  <a class="cap" href="https://youtu.be/Uy8Q1D6YkuQ" target="_blank" rel="noopener">【1分で知る！】卒業生が語る地域みらい留学を通して得た成長（YouTubeで見る）</a>
+ </div>
+
+ <div class="why">
+  <h2>なぜ、中2のうちに動くとよいの？</h2>
+  <p>中学3年生になると、5月から9月まではフェス、夏から秋にかけてはオープンスクール、秋からは寮・下宿の申込や出願の準備と、やることが一度に重なります<br><b>中学2年生の冬のうちに「地域みらい留学とはどのようなものか」「高校でどんなことをしてみたいか」を考えておくと、中学3年生の春から、落ち着いて学校選びを進めていただけます</b></p>
+ </div>
+
+ <div class="three">
+  <div class="lb">3月までに</div>
+  <h2>この冬にやること、3つだけ</h2>
+  <ol>
+   <li><b>イベントに1つ参加する</b><span>2月14日（日）に、中2と保護者向けのオンラインイベント「冬の高校ミニフェス」があります<br>在校生や卒業生の体験談を聞けて、高校の先生からも その日のうちに くわしい話を聞けます</span><a href="https://c-mirai.jp/events/097460?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=minifes_0214" target="_blank" rel="noopener">冬の高校ミニフェスを見る →</a></li>
+   <li><b>親子で「なぜ行きたいか」を話す</b><span>保護者と本人で、気持ちが少し違うこともあります</span></li>
+   <li><b>費用の目安を知る</b><span>学校ごとの費用の目安がわかる「費用シミュレーター」を準備しています</span><span class="soon">Coming soon</span></li>
+  </ol>
+ </div>
+
+</div></header>
+
+<main class="wrap">
+
+ <section class="sec" id="monthly">
+  <h2 class="sign">1月・2月・3月にやること</h2>
+  <p class="lead">1か月に やることは2〜3個です<br><span class="who p">保護者</span>と<span class="who k">本人</span>で分けています</p>
+  <div id="mcards"></div>
+ </section>
+
+ <section class="sec" id="flow">
+  <h2 class="sign">4月から入学までの流れ</h2>
+  <p class="lead">中学3年生の4月から入学までの1年間を、5つの時期に分けてご紹介します</p>
+  <p class="src">時期は昨年度の流れをもとにした目安です<br><b>学校や県によって異なるため、今後のイベントや来年度に随時発表される情報をご確認ください</b></p>
+  <ol class="flow">
+   <li><div class="w">中3の4〜6月</div><div class="nm">出会う</div><p>5月のオンラインフェスや6月からの対面のフェスで学校の人と話し、気になる学校を5校ほどに絞る</p>
+    <div class="fes"><h3>フェスって？</h3><p>地域みらい留学の高校が一度に集まる合同学校説明会です<br>各校の先生や、いま通っている高校生から、直接話を聞けます（参加無料・予約制）</p><ul><li><b>5月</b>オンラインフェス</li><li><b>6月〜8月</b>東京・大阪で対面開催</li><li><b>9月</b>オンラインフェス</li></ul></div><div class="pt">ポイント：中学校の担任に「県外の高校も考えている」と早めに伝える</div></li>
+   <li><div class="w">7〜8月</div><div class="nm">見に行く</div><p>オープンスクールで現地を実際に訪問し、寮や下宿の様子も見る<br>8月までは対面のフェスもあります</p></li>
+   <li><div class="w">9〜12月</div><div class="nm">申し込む</div><p>9月のオンラインフェス、寮・下宿の申込（時期は学校によって違います）、三者面談、出願の準備</p></li>
+   <li><div class="w">2028年1〜3月</div><div class="nm">受ける</div><p>出願、試験や面接、合格発表</p><div class="pt">ポイント：島の学校などは、天候で船や飛行機が欠航することがあるので前泊も考える</div></li>
+   <li><div class="w">3〜4月</div><div class="nm">旅立つ</div><p>入寮の手続きと、入学の準備</p></li>
+  </ol>
+  <div class="links"><a class="pill" href="https://c-mirai.jp/schools?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=schools_list" target="_blank" rel="noopener">学校を探す →</a><a class="pill" href="https://c-mirai.jp/nyushi?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=nyushi_guide" target="_blank" rel="noopener">地域みらい留学のすすめかた →</a></div>
+ </section>
+
+ <section class="sec" id="help">
+  <h2>困ったときは</h2>
+  <p class="lead">よく届く質問をまとめました</p>
+  <div id="qas"></div>
+  <div class="ask">
+   <p>ここで解決しない場合は、LINEで事務局にお気軽にご相談ください</p>
+   <a class="btn" href="https://lhcn.li/line/source/68e6178d0ded902ced8e911d" target="_blank" rel="noopener">LINEで事務局に聞く</a>
+  </div>
+ </section>
+
+ <footer>
+  <p>学校や県によって異なるため、今後のイベントや来年度に随時発表される情報をご確認ください</p>
+  <p style="margin-top:8px"><a href="https://c-mirai.jp/schools?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=schools_list">学校を探す</a><a href="https://c-mirai.jp/faqs?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=faq">よくある質問</a><a href="https://c-mirai.jp/?utm_source=chu2_guide&amp;utm_medium=web&amp;utm_campaign=2027_chu2_guide&amp;utm_content=official_top">地域みらい留学 公式サイト</a></p>
+  <p style="margin-top:8px">2026年12月17日 更新</p>
+ </footer>
+</main>
+
+<div class="dock"><a class="btn" href="https://lhcn.li/line/source/68e6178d0ded902ced8e911d" target="_blank" rel="noopener">LINEで最新情報をGET</a></div>
+
+<script>
+const MONTHS = [
+ {m:1, nm:'知る', key:'2027-01',
+  items:[
+   ['p','地域みらい留学のしくみを知る','都道府県の枠をこえて、地域の公立高校に進学できるしくみです'],
+   ['k','先輩たちの体験談を見てみる','高校生や卒業生、保護者の話を、記事とInstagramの動画で集めました','taiken.html','体験談まとめを見る'],
+   ['p','中1・中2向けの学校説明会をのぞいてみる','学校ごとに、中1・中2向けのオンライン説明会を開いていることがあります'],
+   ['k','公式サイトで、気になる学校の写真や紹介を見てみる',''],
+  ],
+  ev:null},
+ {m:2, nm:'参加する', key:'2027-02',
+  items:[
+   ['p','冬の高校ミニフェスに親子で参加する','家から参加できるオンラインのイベントです（カメラオフでも参加できます）'],
+   ['p','親子で「なぜ行きたいか」を話す','フェスで印象に残ったことから話すと始めやすいです'],
+   ['k','「高校でやってみたいこと」を3つ書き出す',''],
+  ],
+  img:['img/minifes.webp','冬の高校ミニフェス 中2・保護者向け 2027年2月14日（日）9:00から オンライン開催 午前は高校生が登壇、学校選びの軸が見つかる、気になる学校と直接話せる','https://c-mirai.jp/events/097460?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=minifes_0214'],
+  pr:['在校生や卒業生から、高校生活の体験談を聞けます（午前は高校生も登壇します）','全国の高校も登壇するので、その日のうちに学校のくわしい情報も聞けます'],
+  ev:['fix','2月14日（日）9:00〜11:00　冬の高校ミニフェス（オンライン・中2と保護者向け）','https://c-mirai.jp/events/097460?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=minifes_0214']},
+ {m:3, nm:'準備する', key:'2027-03',
+  items:[
+   ['p','気になる学校を3校ほど見つけておく','「学校を探す」で探せます'],
+   ['p','このページの「4月から入学までの流れ」を親子で読む','中3の1年間で何をするか、春休みのうちに つかんでおきましょう'],
+   ['k','気になる学校の動画やSNSを見てみる',''],
+  ],
+  ev:null},
+];
+const LINKS = {
+ 1:[['地域みらい留学とは','https://c-mirai.jp/?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=about#about'],['イベントを探す','https://c-mirai.jp/events?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=event_list']],
+ 3:[['学校を探す','https://c-mirai.jp/schools?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=schools_list']],
+};
+const QA = {
+ '学校の選び方':[
+  ['どうやって学校を選べばいいですか？','「学校選択の軸を見つけよう」「学校を5校までしぼろう」など、選び方の順番を「地域みらい留学のすすめかた」にまとめています\n気になる学校が見つかったら、フェスや各校の説明会で直接話を聞いてみましょう','',[['地域みらい留学のすすめかた','https://c-mirai.jp/nyushi?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=nyushi_guide'],['学校を探す','https://c-mirai.jp/schools?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=schools_list'],['イベントを探す','https://c-mirai.jp/events?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=event_list']]],
+  ['受検の前に、学校を見に行く必要はありますか？','受検の前に現地を訪問するよう求める学校が多くあります\nオープンスクールや見学会の情報は、各校がイベント一覧に記載しています','',[['イベントを探す','https://c-mirai.jp/events?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=event_list'],['よくある質問','https://c-mirai.jp/faqs?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=faq']]],
+  ['卒業後の進路はどこで見られますか？','各校のページの「卒業後の進路」で、大学・専門学校・就職などの人数を確かめられます\n地域での経験を大学進学に生かす話の記事もあります','',[['学校を探す','https://c-mirai.jp/schools?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=schools_list'],['大学進学についての記事','https://c-mirai.jp/magazines/8mqv4200ivte?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=article_university']]],
+ ],
+ '受検のしくみ':[
+  ['受検までの流れを知りたい','中3の1年間は、高校探し（4〜6月）→学校との接点づくり（7〜9月）→受検準備（10〜12月）→入試（1〜3月）の順に進みます\nくわしくは「受検までの流れを知ろう」の記事にまとめています','',[['受検までの流れを知ろう','https://c-mirai.jp/magazines/4flptu_pgo?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=article_exam_flow'],['地域みらい留学のすすめかた','https://c-mirai.jp/nyushi?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=nyushi_guide']]],
+  ['県外から受けるには、どんな手続きが必要ですか？','県外の公立高校を受けるときは、ふだんの受検とは別に、事前の手続きが必要になるのが一般的です\n手続きの中身や時期は県や学校によって異なり、中学校の先生の協力も必要になります\nいまの段階では「こういう手続きがある」と知っておくだけで大丈夫です\n志望校が本格的に決まったら、各学校にお問い合わせください','',[['よくある質問','https://c-mirai.jp/faqs?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=faq'],['学校を探す','https://c-mirai.jp/schools?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=schools_list']]],
+  ['併願はできますか？','私立高校との併願は可能ですが、公立高校については「1つの都道府県」しか受検できません\nただし、推薦入試と一般入試で、異なる公立高校の受検をすることは可能です\nまた、推薦・一般・二次募集など複数回の受検が設定されている場合もあります\nこれらは県の教育委員会の入試要綱で規定されるため、必ず最新の入試要綱が発表されてからご確認ください','',[['よくある質問','https://c-mirai.jp/faqs?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=faq']]],
+ ],
+ 'お金':[
+  ['1年間にいくらかかりますか？','おもに「学費」（入学金・授業料・教材費など）と、「現地での生活費」（寮費や下宿代・食費など）がかかります\n寮などの費用は、学校によって2万〜8万円と さまざまです\n学校ごとの金額は、各校のページの「学費・生活費」で、入学初年度の経費や月々の住居費を確かめられます','',[['費用の全体像（お役立ち記事）','https://c-mirai.jp/magazines/lpol9uek1mx?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=article_cost'],['学校を探す','https://c-mirai.jp/schools?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=schools_list']]],
+  ['使える補助や奨学金はありますか？','寮費や帰省の交通費の一部を補助している自治体もあるので、気になる学校の町にも確かめてみてください\n「地域みらい留学奨学金」という制度があります\n募集は例年、中3の6月中旬ごろから始まります','※その他団体や国の制度などでも奨学金 / 支援などは行っております\nぜひお調べください',[['地域みらい留学奨学金','https://c-mirai.jp/scholarship?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=scholarship'],['費用の全体像と補助金（お役立ち記事）','https://c-mirai.jp/magazines/lpol9uek1mx?utm_source=chu2_guide&utm_medium=web&utm_campaign=2027_chu2_guide&utm_content=article_cost']]],
+ ],
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/\n/g,'<br>');
+
+function today(){ return new Date(); }
+function curMonth(t){
+ const y = t.getFullYear(), m = t.getMonth()+1;
+ if (y === 2027 && m <= 3) return m;
+ return null;
+}
+
+function render(){
+ const t = today(), cm = curMonth(t);
+ $('#mcards').innerHTML = MONTHS.map(x => `
+  <div class="mon ${x.m===cm?'cur':''}" id="m${x.m}">
+   <div class="hd"><span class="m">${x.m}月</span><span class="nm">${x.nm}</span>${x.m===cm?'<span class="badge">いまここ</span>':''}</div>
+   ${x.img?`<a class="bn" href="${x.img[2]}" target="_blank" rel="noopener"><img src="${x.img[0]}" alt="${esc(x.img[1])}" width="1080" height="620" loading="lazy"></a>`:''}
+   <ul>${x.items.map(([w,a,b,u,ut]) => `<li><span class="who ${w}">${w==='p'?'保護者':'本人'}</span>${esc(a)}${b?`<small>${esc(b)}</small>`:''}${u?`<a class="go" href="${u}">${esc(ut)}</a>`:''}</li>`).join('')}</ul>
+   ${x.pr?`<div class="pr"><b>ミニフェスで できること</b><ul>${x.pr.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+   ${x.ev?`<div class="ev"><span class="lab ${x.ev[0]}">${x.ev[0]==='fix'?'確定':'予定'}</span>${x.ev[2]?`<a href="${x.ev[2]}" target="_blank" rel="noopener">${esc(x.ev[1])} →</a>`:esc(x.ev[1])}</div>`:''}
+   ${LINKS[x.m]?`<div class="links">${LINKS[x.m].map(([a,h]) => `<a class="pill" href="${h}" target="_blank" rel="noopener">${esc(a)} →</a>`).join('')}</div>`:''}
+  </div>`).join('');
+}
+{ const dock = document.querySelector('.dock'), seen = new Set();
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); dock.classList.toggle('off', seen.size > 0); });
+  ['#help','footer'].forEach(q => io.observe(document.querySelector(q))); }
+
+$('#qas').innerHTML = Object.values(QA).flat().map(([q,a,n,l]) => `<details class="qa"><summary>${esc(q)}</summary><div class="a">${esc(a)}${n?`<small>${esc(n)}</small>`:''}${l&&l.length?`<div class="links">${l.map(([t,h]) => `<a class="pill" href="${h}" target="_blank" rel="noopener">${esc(t)} →</a>`).join('')}</div>`:''}</div></details>`).join('');
+render();
+</script>
+<script>
+// 動画：ふつうに開いたときは無音で自動再生、Artifactなど他のページの中ではサムネとリンクのまま（埋め込みが止められるため）
+function ytAuto(){ if (window.top !== window) return; document.querySelectorAll('.vd .im[data-yt]').forEach(el => { const id = el.dataset.yt; el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0" title="${el.dataset.t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }); }
+</script>
+<script>ytAuto()</script>
+</body>
+</html>
